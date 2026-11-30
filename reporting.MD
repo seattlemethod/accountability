@@ -7,14 +7,6 @@ Double entry bookkeeping provides the integrity mechanism. Accounting provides t
 > [!NOTE]
 > Financial Performance and Analysis (FP&A) information tends to be disconnected from financial reporting information.
 
-
-<details>
-  <summary>More Information</summary>
-
-  [Seattle Method](https://seattlemethod.blogspot.com/)
-</details>
-
-
 # Overview
 Here is a nontechnical business-oriented summary of the logic expressed using machine interpretable technical formats such as XBRL and Turtle RDF ontology.
 
