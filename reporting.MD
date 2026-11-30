@@ -1,11 +1,17 @@
 # Reporting
 
+Reporting makes claims; structured aggregates, packages, and exposes state of accounts and changes in state caused by business events via formal interfaces (a.k.a. balance sheet, income statement, cash flow statement, statement of changes in equity); reporting is the interface layer; Analysis uses reporting to create insight. Analysis interprets claims and evidence to support decisions. while reporting communicates what happened; analysis figures out what it means; governance rarely acts on raw claims; governance acts on analyzed claims
+
+Double entry bookkeeping provides the integrity mechanism. Accounting provides the vocabulary. The enterprise chart of accounts provides the local implementation of the account for the purposes of creating an accounting. The financial reporting framework provides the shared semantics of enterprises using a financial reporting framework. Financial reports provide the communication artifact. Accountability is the social purpose being served.
+
+Financial Performance and Analysis (FP&A) tends to be disconnected from financial reporting.
+
+# Overview
 Here is a nontechnical business-oriented summary of the logic expressed using Turtle RDF ontology and the XBRL which describes a report.
 
 > This logical model describes a business report as a structured system of facts, disclosures, dimensions, and validation rules that enables business information to be organized, explained, analyzed, and automatically checked for consistency and completeness.
 
 > The logical model presents a business report as a structured collection of facts, organized into recognized reporting patterns, governed by rules, and capable of being validated automatically. Rather than viewing a report as a document, it views a report as a coherent information model that can be understood by both people and software.
-
 
 ## Executive Summary
 
