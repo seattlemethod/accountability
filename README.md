@@ -1,5 +1,10 @@
 # Accountability
 Accountability and trust by design framework
++ ***Governance*** enables the possibility of accountability by defining what is expected.
++ ***Accountability*** creates the obligation to answer for performance.
++ ***Accounting*** creates an account of reality.
++ ***Assurance*** is an independent account of an accounting.
++ ***Reporting*** provides information about an accounting.
 
 ![Accountability Framework](https://xbrlsite.azurewebsites.net/2026/library/accountability.jpg)
 
