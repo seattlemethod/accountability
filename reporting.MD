@@ -139,13 +139,13 @@ This distinction is fundamental to accounting and financial reporting.
 
 ## 6. Reports Follow Recognized Information Patterns
 
-The model introduces the concept of an Information Model Definition that specifies how information should be organized.
+The model introduces the concept of an Information Model Definition that explains how information is organized within a structure.
 
 Two broad pattern types are defined:
 
 ### Concept Arrangement Patterns
 
-These organize business concepts.
+These explain and describe how business and financial Concepts are organized within a container of Line Items.
 
 Included patterns are:
 
@@ -161,6 +161,9 @@ Included patterns are:
 These correspond to common reporting structures.
 
 Examples:
+#### Set
+
+A set of concepts that go together but are not mathematically related.
 
 #### Roll-Up
 
@@ -170,24 +173,23 @@ Assets = Cash + Receivables + Inventory
 
 Beginning Balance + Changes = Ending Balance
 
-#### Variance
+#### Variance (a.k.a. Difference)
 
 Budget versus Actual
 
-#### Adjustment
+#### Adjustment (a.k.a. Restatement)
 
 Prior-period correction
 
 ## 7. The Model Supports Dimensional Reporting
 
-The model recognizes that reports often need multiple perspectives on the same fact.
+The model recognizes that reports often need multiple perspectives on the same fact. As such, the model contains a flexible multidimensional model.
 
 It provides:
 
-- Dimensions
-- Members
-- Hypercubes (a.k.a. Tables)
-- Dimensions (a.k.a. Axes)
+- Hypercubes (a.k.a. Tables) used to connect
+- Dimensions (a.k.a. Axes) used to differentiate
+- Members which are specific differentiators within a domain of a dimension
 
 The model explicitly states:
 
@@ -205,12 +207,14 @@ A report can analyze information by:
 - Market
 - Business unit
 - Customer category
+- Instrument
 
 For example:
 
-Revenue can be analyzed by:
+Therefore, things like Revenue can be analyzed by:
 
-- Region
+- Geographic area
+- Business segment
 - Product line
 - Customer type
 
@@ -218,7 +222,7 @@ simultaneously.
 
 ## 8. Reports Have Structural Building Blocks
 
-The model defines report elements used to construct reporting models:
+The model defines report elements used to construct reporting structures:
 
 - Networks
 - Hypercubes
@@ -239,7 +243,8 @@ An abstract element exists only to organize other concepts and is not itself rep
 
 Networks are graph structures that connect report elements.
 
-This suggests the model sees reports as networks of related information rather than merely lists of facts.
+The model sees reports as networks of related information rather than merely lists of facts. All information in a report is provided within some structure, meaning 
+that there is no information "free floating" in space. These structures of information are referred to as Information Blocks.  Information Blocks are used to create disclosures.
 
 ## 9. The Model Models Disclosures Explicitly
 
@@ -258,11 +263,11 @@ This captures not just reported information but how disclosures are expected to 
 
 ## 10. Business Reports Are Governed by Rules
 
-A major portion of the model is devoted to rules (a.k.a. Conditions).
+A major portion of the model is devoted to rules (a.k.a. Conditions). Rules specify what is permitted, what is not permitted, assertions, restrictions, conatraints.
 
-Rules are machine-interpretable constraints or inferences.
+Rules are machine-interpretable assertions, constraints, restrictions, or inferences.
 
-Types include:
+Rule (a.k.a. Condition) Types include:
 
 ### Mathematical Rules
 
@@ -274,7 +279,7 @@ Assets = Liabilities + Equity
 
 ### Structural Rules
 
-Govern report organization.
+Govern report organization. For example, a structural rule secifies that a Dimension is part of a Hypercube.
 
 ### Consistency Rules
 
@@ -286,11 +291,11 @@ Ensure proper categorization.
 
 ### Reporting Checklist Rules
 
-Verify completeness.
+Verify completeness of a report.
 
 ### Disclosure Mechanics Rules
 
-Govern disclosure formatting and presentation.
+Govern disclosure the mechanical organization of a disclosure. For example, specifies that a disclosure must be a roll up and the specific line item of the roll up total.
 
 ### Mapping Rules
 
@@ -298,7 +303,7 @@ Translate one representation into another.
 
 ### Derivation Rules
 
-Derive missing information from existing information.
+Derive missing information from existing information. For example, it the line item "Noncurrent Assets" is not explicitly reported it specifies how to compute that line item.
 
 ## 11. The Model Makes Strong Logical Separations
 
