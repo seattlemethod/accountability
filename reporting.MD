@@ -4,7 +4,8 @@ Reporting makes claims; structured aggregates, packages, and exposes state of ac
 
 Double entry bookkeeping provides the integrity mechanism. Accounting provides the vocabulary. The enterprise chart of accounts provides the local implementation of the account for the purposes of creating an accounting. The financial reporting framework provides the shared semantics of enterprises using a financial reporting framework. Financial reports provide the communication artifact. Accountability is the social purpose being served.
 
-Financial Performance and Analysis (FP&A) tends to be disconnected from financial reporting.
+> [!NOTE]
+> Financial Performance and Analysis (FP&A) information tends to be disconnected from financial reporting information.
 
 # Overview
 Here is a nontechnical business-oriented summary of the logic expressed using machine interpretable technical formats such as XBRL and Turtle RDF ontology.
