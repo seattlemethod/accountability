@@ -9,10 +9,9 @@ Double entry bookkeeping provides the integrity mechanism. Accounting provides t
 
 
 <details>
-<summary>My top THINGS-TO-RANK</summary>
+  <summary>More Information</summary>
 
-YOUR TABLE
-
+  [Seattle Method](https://seattlemethod.blogspot.com/)
 </details>
 
 
