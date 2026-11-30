@@ -7,6 +7,6 @@ Accountability and trust by design framework
 <details>
   <summary>Additional Information:</summary>
 
-> [Seattle Method](https://seattlemethod.blogspot.com/)
-> [Trust by Design](https://digitalfinancialreporting.blogspot.com/2026/11/trust-by-design.html)
++ [Seattle Method](https://seattlemethod.blogspot.com/)
++ [Trust by Design](https://digitalfinancialreporting.blogspot.com/2026/11/trust-by-design.html)
 </details>
