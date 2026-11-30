@@ -23,7 +23,7 @@ Its purpose is to provide a formal model of how business information is assemble
 
 The ontology defines a hierarchy:
 
-> Report Set → Report → Structure → Fact Set → Fact.
+> Report Set → Report → Structure → Information Block → Fact.
 
 In business terms:
 
@@ -43,148 +43,153 @@ an assertion relating a concept, reporting entity, reporting period, and value.
 
 Examples:
 
-Revenue for Company A during 2026 was $10 million.
-Cash at December 31, 2026 was $2 million.
-The company has one operating segment.
+- Revenue for Company A during 2026 was $10 million.
+- Cash at December 31, 2026 was $2 million.
+- The company has one operating segment.
 
 Every fact must have:
 
-exactly one fact value
-at least three aspects that identify what the fact means
-3. Facts Have Values
+- exactly one fact value
+- at least three aspects that identify what the fact means
+
+## 3. Facts Have Values
 
 The ontology explicitly separates the fact itself from its value.
 
 Two broad categories of values are recognized:
 
-Numeric Values
+### Numeric Values
 
 Examples:
 
-Revenue
-Net income
-Inventory quantity
-Employee count
-Nonnumeric Values
+- Revenue
+- Net income
+- Inventory quantity
+- Employee count
+
+### Nonnumeric Values
 
 Examples:
 
-Narrative disclosures
-Descriptive text
-Explanations
-Accounting policies
+- Narrative disclosures
+- Descriptive text
+- Explanations
+- Accounting policies
 
-The ontology further distinguishes:
+The model further distinguishes:
 
-Text
-Textual values
-Prose
-Parenthetical explanations attached to disclosures
+- Text
+- Textual values
+- Prose
+- Parenthetical explanations attached to disclosures
 
 This reflects the reality that reporting consists of both numbers and explanations.
 
 ## 4. Facts Are Defined by Aspects
 
-One of the most important ideas in the ontology is the concept of an Aspect.
+One of the most important ideas in the model is the concept of an Aspect.
 
 An aspect is a characteristic that qualifies a fact.
 
-The ontology divides aspects into:
+The model divides aspects into:
 
-Core Aspects
+### Core Aspects
 
 These are required to identify a fact:
 
-Reporting Entity
-Concept
-Calendar Period
+- Reporting Entity
+- Concept
+- Calendar Period
 
 Together these answer:
 
-Who?
-What?
-When?
-Noncore Aspects
+- Who?
+- What?
+- When?
+
+### Noncore Aspects
 
 Additional qualifiers that provide further detail.
 
-## 5. The Ontology Distinguishes Stocks and Flows
+## 5. The Model Distinguishes Stocks and Flows
 
 The reporting period aspect is further divided into:
 
-Stock
+### Stock
 
 A point-in-time measurement.
 
 Examples:
 
-Cash balance
-Inventory balance
-Accounts receivable balance
-Flow
+- Cash balance at a point in time
+- Inventory balance at a point in time
+- Accounts receivable balance at a point in time
+
+### Flow
 
 A measurement covering a period.
 
 Examples:
 
-Revenue for the year
-Expenses for the quarter
-Cash flows during a month
+- Revenue for the year
+- Expenses for the quarter
+- Cash flows during a month
 
 This distinction is fundamental to accounting and financial reporting.
 
 ## 6. Reports Follow Recognized Information Patterns
 
-The ontology introduces the concept of an Information Model Definition that specifies how information should be organized.
+The model introduces the concept of an Information Model Definition that specifies how information should be organized.
 
 Two broad pattern types are defined:
 
-Concept Arrangement Patterns
+### Concept Arrangement Patterns
 
 These organize business concepts.
 
 Included patterns are:
 
-Text Blocks
-Sets
-Roll-Ups
-Roll-Forwards
-Variances
-Adjustments
-Arithmetic Relationships
-Roll-Forward Information
+- Sets
+- Roll-Ups
+- Roll-Forwards
+- Variances
+- Adjustments
+- Arithmetic Relationships
+- Roll-Forward Information
+- Text Blocks
 
 These correspond to common reporting structures.
 
 Examples:
 
-Roll-Up
+#### Roll-Up
 
 Assets = Cash + Receivables + Inventory
 
-Roll-Forward
+#### Roll-Forward
 
 Beginning Balance + Changes = Ending Balance
 
-Variance
+#### Variance
 
 Budget versus Actual
 
-Adjustment
+#### Adjustment
 
 Prior-period correction
+
 ## 7. The Model Supports Dimensional Reporting
 
-The ontology recognizes that reports often need multiple perspectives on the same fact.
+The model recognizes that reports often need multiple perspectives on the same fact.
 
 It provides:
 
-Dimensions
-Members
-Hypercubes (Tables)
-Axes
+- Dimensions
+- Members
+- Hypercubes (a.k.a. Tables)
+- Dimensions (a.k.a. Axes)
 
-The ontology explicitly states:
+The model explicitly states:
 
 Table = Hypercube
 Axis = Dimension
@@ -193,108 +198,111 @@ In business language:
 
 A report can analyze information by:
 
-Geography
-Product
-Market
-Business unit
-Customer category
+- Business Segment
+- Geographic Area
+- Scenario
+- Product
+- Market
+- Business unit
+- Customer category
 
 For example:
 
 Revenue can be analyzed by:
 
-Region
-Product line
-Customer type
+- Region
+- Product line
+- Customer type
 
 simultaneously.
 
 ## 8. Reports Have Structural Building Blocks
 
-The ontology defines report elements used to construct reporting models:
+The model defines report elements used to construct reporting models:
 
-Networks
-Hypercubes (tables)
-Members
-Line Items
-Concepts
-Abstract Concepts
+- Networks
+- Hypercubes
+- Members
+- Line Items
+- Concepts
+- Abstract (a.k.a. Container)
 
-A concept is the atomic reporting concept.
+A concept is the reporting concept, a line item of a report.
 
 Examples:
 
-Revenue
-Cash
-Net Income
+- Revenue
+- Cash
+- Net Income
 
-An abstract concept exists only to organize other concepts and is not itself reported.
+An abstract element exists only to organize other concepts and is not itself reported. An abstract element is a container.
 
 Networks are graph structures that connect report elements.
 
-This suggests the ontology sees reports as networks of related information rather than merely lists of facts.
+This suggests the model sees reports as networks of related information rather than merely lists of facts.
 
-## 9. The Ontology Models Disclosures Explicitly
+## 9. The Model Models Disclosures Explicitly
 
-The ontology includes a disclosure framework:
+The model includes a disclosure framework:
 
-Topic → Disclosure → Template / Exemplar.
+> Topic → Disclosure → Template / Exemplar.
 
 This means:
 
-A topic is a reporting area.
-A disclosure communicates information about the topic.
-A template describes the disclosure structure.
-An exemplar shows a completed example.
+- A topic is a reporting area.
+- A disclosure communicates information about the topic.
+- A template describes the disclosure structure.
+- An exemplar shows a completed example.
 
 This captures not just reported information but how disclosures are expected to be prepared and presented.
 
 ## 10. Business Reports Are Governed by Rules
 
-A major portion of the ontology is devoted to rules.
+A major portion of the model is devoted to rules (a.k.a. Conditions).
 
 Rules are machine-interpretable constraints or inferences.
 
 Types include:
 
-Mathematical Rules
+### Mathematical Rules
 
 Arithmetic relationships.
 
 Example:
 
 Assets = Liabilities + Equity
-Structural Rules
+
+### Structural Rules
 
 Govern report organization.
 
-Consistency Rules
+### Consistency Rules
 
 Ensure information agrees throughout the report.
 
-Type Classification Rules
+### Type Classification Rules
 
 Ensure proper categorization.
 
-Reporting Checklist Rules
+### Reporting Checklist Rules
 
 Verify completeness.
 
-Disclosure Mechanics Rules
+### Disclosure Mechanics Rules
 
 Govern disclosure formatting and presentation.
 
-Mapping Rules
+### Mapping Rules
 
 Translate one representation into another.
 
-Imputation Rules
+### Derivation Rules
 
 Derive missing information from existing information.
 
-## 11. The Ontology Makes Strong Logical Separations
+## 11. The Model Makes Strong Logical Separations
 
-The ontology includes formal disjointness axioms.
+The model includes formal disjointness axioms.
 
 Examples:
 
@@ -306,9 +314,9 @@ Examples:
 
 These logical boundaries prevent ambiguity and support automated reasoning.
 
-## What I Think Is the Most Important Idea
+## The Most Important Idea
 
-Stepping back from the technical RDF syntax, this ontology appears to embody a very specific view of business reporting:
+This model embodies a very specific view of business reporting:
 
-A business report is a system of facts. Facts are identified by aspects, organized into structures, expressed through disclosure patterns, analyzed through dimensions, governed by rules, and ultimately assembled into coherent reports.
+A business report is a system of facts. Facts are identified by aspects (a.k.a. dimensions), organized into connections (a.k.a. associations, relations) which form information structures, expressed through disclosure patterns, analyzed through dimensions, governed by rules (a.k.a. conditions), and ultimately assembled into coherent reports.
 
