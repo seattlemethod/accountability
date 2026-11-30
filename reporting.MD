@@ -87,7 +87,7 @@ This reflects the reality that reporting consists of both numbers and explanatio
 
 ## 4. Facts Are Defined by Aspects
 
-One of the most important ideas in the model is the concept of an Aspect.
+One of the most important ideas in the model is the concept of an Aspect (a.k.a. Dimension, Axis).
 
 An aspect is a characteristic that qualifies a fact.
 
@@ -98,8 +98,8 @@ The model divides aspects into:
 These are required to identify a fact:
 
 - Reporting Entity
-- Concept
 - Calendar Period
+- Concept
 
 Together these answer:
 
@@ -109,7 +109,7 @@ Together these answer:
 
 ### Noncore Aspects
 
-Additional qualifiers that provide further detail.
+Additional qualifiers that provide further capabilities to distinguish on fact from another fact can be added by a report model creator.
 
 ## 5. The Model Distinguishes Stocks and Flows
 
@@ -117,7 +117,7 @@ The reporting period aspect is further divided into:
 
 ### Stock
 
-A point-in-time measurement.
+A point-in-time measurement. "As of" a specific point in time.
 
 Examples:
 
@@ -127,7 +127,7 @@ Examples:
 
 ### Flow
 
-A measurement covering a period.
+A measurement covering a period. "For period" typically shown on income statement, cash flow statement, statement of changes in equity.
 
 Examples:
 
