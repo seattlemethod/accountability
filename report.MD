@@ -22,7 +22,7 @@ Facts are the individual pieces of information being reported.
 
 In simple terms, a report is viewed as an organized arrangement of business facts rather than just pages of text and numbers.
 
-##What a fact is
+## What a fact is
 
 A fact is the basic unit of information.
 
