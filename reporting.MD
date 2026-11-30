@@ -39,7 +39,7 @@ This means every report is ultimately composed of facts that have been organized
 
 The model treats a fact as the fundamental unit of reporting. A fact is defined as:
 
-an assertion relating a concept, reporting entity, reporting period, and value.
+a claim relating a concept, reporting entity, reporting period, any other differentiating facets which explains an observation or measurement and value.
 
 Examples:
 
