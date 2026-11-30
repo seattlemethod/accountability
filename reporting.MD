@@ -30,8 +30,8 @@ In business terms:
 - A report set is a collection of reports.
 - A report is a coherent business report.
 - A report contains a structure.
-- A structure contains one or more fact sets.
-- A fact set contains one or more facts.
+- A structure contains one or more information blocks.
+- A information blocks contain one or more facts.
 
 This means every report is ultimately composed of facts that have been organized into meaningful structures.
 
