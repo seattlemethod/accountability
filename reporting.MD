@@ -14,8 +14,8 @@ Here is a nontechnical business-oriented summary of the logic expressed using Tu
 > The logical model presents a business report as a structured collection of facts, organized into recognized reporting patterns, governed by rules, and capable of being validated automatically. Rather than viewing a report as a document, it views a report as a coherent information model that can be understood by both people and software.
 
 
-## Executive Summary of the Ontology
-The ontology describes a business report as a structured system of information that can be understood, validated, and reasoned about by both people and machines. A report is not viewed as a document of pages and paragraphs. Instead, it is viewed as a collection of facts organized into structures, disclosures, reporting patterns, dimensions, and rules.
+## Executive Summary of the Model
+The model describes a business report logically as a structured system of information that can be understood, validated, and reasoned about by both people and machines. A report is not viewed as a document of pages and paragraphs. Instead, it is viewed as a collection of facts organized into structures, disclosures, reporting patterns, dimensions, and rules.
 
 Its purpose is to provide a formal model of how business information is assembled, organized, communicated, checked, and interpreted.
 
