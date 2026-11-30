@@ -13,7 +13,7 @@ This document defines a model for how a business report is organized, how inform
 
 What the model says a business report contains
 
-The ontology views a business report as a structured collection of information:
+The model views a business report as a structured collection of information:
 
 A report set contains one or more reports.
 A report contains a structure.
@@ -50,7 +50,7 @@ This reflects how real business reports contain both numbers and explanatory tex
 
 How information is organized
 
-The ontology identifies common reporting patterns used in financial and business reporting:
+The model identifies common reporting patterns used in financial and business reporting:
 
 Roll-ups (totals made up of components)
 Roll-forwards (beginning balance + changes = ending balance)
@@ -73,7 +73,7 @@ It does this through dimensions and members, which allow the same fact to be ana
 
 ## Disclosures and reporting topics
 
-The ontology treats disclosures as organized reporting topics.
+The model treats disclosures as organized reporting topics.
 
 A topic can have:
 
