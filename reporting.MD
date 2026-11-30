@@ -7,7 +7,7 @@ Double entry bookkeeping provides the integrity mechanism. Accounting provides t
 Financial Performance and Analysis (FP&A) tends to be disconnected from financial reporting.
 
 # Overview
-Here is a nontechnical business-oriented summary of the logic expressed using Turtle RDF ontology and the XBRL which describes a report.
+Here is a nontechnical business-oriented summary of the logic expressed using machine interpretable technical formats such as XBRL and Turtle RDF ontology.
 
 > This logical model describes a business report as a structured system of facts, disclosures, dimensions, and validation rules that enables business information to be organized, explained, analyzed, and automatically checked for consistency and completeness.
 
@@ -21,7 +21,7 @@ Its purpose is to provide a formal model of how business information is assemble
 
 ## 1. A Business Report Is Built Hierarchically
 
-The ontology defines a hierarchy:
+The model defines a hierarchy:
 
 > Report Set → Report → Structure → Information Block → Fact.
 
@@ -37,7 +37,7 @@ This means every report is ultimately composed of facts that have been organized
 
 ## 2. Facts Are the Core Building Block
 
-The ontology treats a fact as the fundamental unit of reporting. A fact is defined as:
+The model treats a fact as the fundamental unit of reporting. A fact is defined as:
 
 an assertion relating a concept, reporting entity, reporting period, and value.
 
@@ -54,7 +54,7 @@ Every fact must have:
 
 ## 3. Facts Have Values
 
-The ontology explicitly separates the fact itself from its value.
+The model explicitly separates the fact itself from its value.
 
 Two broad categories of values are recognized:
 
