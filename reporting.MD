@@ -191,8 +191,8 @@ It provides:
 
 The model explicitly states:
 
-Table = Hypercube
-Axis = Dimension
+- Table = Hypercube
+- Axis = Dimension
 
 In business language:
 
