@@ -118,7 +118,7 @@ The reporting period aspect is further divided into:
 
 ### Stock
 
-A point-in-time measurement. "As of" a specific point in time.
+A point-in-time measurement. "As of" a specific point in time. (a.k.a. instant, state)
 
 Examples:
 
@@ -128,7 +128,7 @@ Examples:
 
 ### Flow
 
-A measurement covering a period. "For period" typically shown on income statement, cash flow statement, statement of changes in equity.
+A measurement covering a period. (a.k.a. duration, change in state). "For period" typically shown on income statement, cash flow statement, statement of changes in equity.
 
 Examples:
 
