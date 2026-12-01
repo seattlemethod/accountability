@@ -73,7 +73,7 @@ Accounts are contained within Ledgers, including:
 + General Ledger
 + Subledgers
 
-The ledger serves as the official accounting record of the organization.
+The ledger serves as the official accounting record of the organization. A [ledger](https://seattlemethod.blogspot.com/2026/06/ledger.html) is not simply a list.  A ledger is a formal computational substrate.
 
 ### Balances
 
