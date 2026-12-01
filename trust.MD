@@ -113,6 +113,8 @@ or, more completely:
 
 > Governance + Accountability + Assurance → Legitimacy → Trust → Informed Action
 
+or, this graphic shows the trust cycle and the connection between trust and action:
+
 ![Trust Cycle](https://xbrlsite.azurewebsites.net/2026/library/trust-cycle.jpg)
 
 ## What Makes Something "Trusted"?
