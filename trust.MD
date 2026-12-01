@@ -196,3 +196,7 @@ The Trust Model defines trust as a measurable organizational capability rather t
 It proposes that trustworthy reports, systems, AI models, and business claims are the natural result of strong governance, accountability, 
 traceable evidence, effective controls, transparent operations, and independent assurance. In essence, the framework argues that trust 
 is not a starting point; it is the outcome of a well-designed accountability system.
+
+The purpose of the Trust Model is not simply to define trust. It explains how legitimacy is established through governance, accountability, controls, and assurance, and how that legitimacy enables trust. Trust, in turn, enables stakeholders to take action with confidence. The ontology therefore views trust as an operational asset: a measurable outcome that reduces uncertainty, supports decision-making, and allows organizations, markets, institutions, and AI systems to function effectively.
+
+
