@@ -15,3 +15,52 @@ Accountability and trust by design framework
 + [Seattle Method](https://seattlemethod.blogspot.com/)
 + [Trust by Design](https://digitalfinancialreporting.blogspot.com/2026/11/trust-by-design.html)
 </details>
+
+# Modularization
+The following explains the different modules of the accountability model.  Each of the modules works together. Modularization is conscious to maximize practicality, utility, and flexibility.
+
+## Accountability Entry Point
+The accountability entry point pulls all the different modules together into one complete unit. Different entry points are expected to be created for different use cases.
+
+## Foundation Module
+Provides the core abstractions of the accountability model and defines things that are shared by many of the other modules.
+
+## Economic Reality Module
+The economic reality module enable accountability to be grounded (a.k.a. pragmatic system) in the real world.  It provides the semantics of [Resources, Events, Agents](https://en.wikipedia.org/wiki/Resources,_events,_agents) (REA) adn
+ISO/IEC [Accounting and Economic Ontology](https://www.iso.org/standard/67199.html). It also provides artifacts from the real world such as documentation.
+
+## Control and Risk Module
+Control and risk module provides formal concepts for risk management, internal controls, control activities, monitoring, remediation, testing, and control effectiveness.
+
+## Accountability Module
+The accountability module provides the core artifacts and mechanisms related to accountability itself.
+
+## Governance Module
+The governance modeule defines what matters, creates objectives, obligations, permissions, rights, responsibilities, norms, establishes mandates, delegates authorities, sets standards, creates rules, provides oversight, establishes risk parameters.
+
+## Assurance Module
+The assurance module provides the core abstractions related to assurance, audit, reviews, compilations, audit testing, auditor judgement, audit evidence.
+
+## Audit Trail Module
+The audit trail module provides the core abstractions related to records changes, approvals, reviews, workflow transitions and action history. (a.k.a. traceability and trackability)
+
+## Provenance Module
+The provenance module provides mechanisms to discuss lineage, source, derivation, versioning, traceability, and reproducibility semantics. It is expected that this model will rely heavily on the W3C PROV-O ontology.
+>[!IMPORTANT]
+> The relationship between the provenance module and the audit trail module is still trying to be determined.
+
+## Accounting Module
+The accounting module provides the core abstractions and mechanisms related to double-entry bookkeeping and accounting such as journals, ledgers, trial balances, records, etc.
+
+## Reporting Module
+The reporting module provides the core abstractions and mechanisms related to expressing a report including a general business report and the financial statement which is a specialization of a general business report.
+
+## Trust Module
+The trust module provides the core abstractions and mechanisms related to trust. Trust is modeled as an emergent property arising from governance, accountability, controls, provenance, auditability, and assurance.
+
+## Enterprise Module
+The enterprise module provides the core abstractions and mechanisms related to an enterprise and enables an enterprise to articulate its specific models, reports, and other artifacts and extend other modules as deemed appropriate.
+This is the "instance".
+
+## Shapes and Schemas Module
+The shapes and schemas module provides definitions for the shapes or complex artifacts and schemas which explain and describe those complex artifacts.
