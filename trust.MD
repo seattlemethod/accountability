@@ -93,6 +93,28 @@ For example:
 
 In business terms, legitimacy is the foundation that ***makes trust possible at scale***. Personal trust can exist between two individuals. Institutional trust generally requires legitimacy. This aligns with the statement in the model that "Institutional trust requires accountability" and that "Sustainable trust at societal scale requires accountability."
 
+## Trust and Action
+
+A second relationship is even more important.
+
+Trust exists to enable action. Trust is not the end goal.
+
+Stakeholders trust a report so they can invest. Customers trust a company so they can buy. Regulators trust information so they can approve. Managers trust data so they can make decisions. Citizens trust institutions so they can cooperate.
+
+Without trust, action slows down or stops.
+
+The model's emphasis on evidence, provenance, auditability, explainability, and assurance can be interpreted as reducing the uncertainty that prevents action. A "trusted assertion" is not valuable because it is trusted. It is valuable because people can act on it with confidence. The same applies to trusted reports, trusted systems, and trusted AI models.
+
+A concise way to express this relationship is:
+
+> Evidence → Accountability → Trust → Action
+
+or, more completely:
+
+> Governance + Accountability + Assurance → Legitimacy → Trust → Informed Action
+
+![Trust Cycle](https://xbrlsite.azurewebsites.net/2026/library/trust-cycle.jpg)
+
 ## What Makes Something "Trusted"?
 
 The model defines several categories of trusted entities:
