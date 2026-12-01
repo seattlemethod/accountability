@@ -4,7 +4,7 @@ The Accounting Model describes how real-world economic activity becomes financia
 
 ## The Big Idea
 
-Think of the ontology as a blueprint for financial accountability:
+Think of the model as a blueprint for financial accountability:
 
 + Something happens in the real world.
 + The business event is recorded.
@@ -56,7 +56,7 @@ These are explicitly defined as different concepts.
 
 ### Accounts
 
-Postings are assigned to Accounts. The ontology includes the familiar accounting categories:
+Postings are assigned to Accounts. The model includes the familiar accounting categories:
 
 + Asset Accounts
 + Liability Accounts
