@@ -63,7 +63,35 @@ An independent reviewer can examine the process and verify what occurred.
 
 The information or system consistently performs as expected.
 
+### Legitimacy
+
+Legitimacy is the condition in which authority is accepted not because compliance is compelled, but because its exercise is understood, accountable, and judged to be appropriate.
+
 Together, these characteristics form the basis of trustworthiness.
+
+## Trust and Legitimacy
+
+A useful way to read the model is:
+
+> Accountability → Legitimacy → Trust
+
+Legitimacy answers the question:
+
+"Does this person, institution, process, report, or AI system have the right to make this claim or take this action?"
+
+Trust answers:
+
+"Given that legitimacy, do I have confidence in its outputs and behavior?"
+
+The trust model repeatedly emphasizes governance, controls, accountability, assurance, and independent verification. Those are not merely trust-building mechanisms. They are also the mechanisms by which institutions establish legitimacy. A system that has no accountable actor, no governance, no evidence, and no assurance may function, but it lacks institutional legitimacy.
+
+For example:
+
++ An auditor is trusted because the profession is legitimate.
++ A court is trusted because it derives legitimacy from recognized governance and authority.
++ A corporate report is trusted because it is issued through legitimate governance and reporting processes.
+
+In business terms, legitimacy is the foundation that ***makes trust possible at scale***. Personal trust can exist between two individuals. Institutional trust generally requires legitimacy. This aligns with the statement in the model that "Institutional trust requires accountability" and that "Sustainable trust at societal scale requires accountability."
 
 ## What Makes Something "Trusted"?
 
