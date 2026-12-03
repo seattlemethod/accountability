@@ -50,7 +50,7 @@ A risk is simply:
 Examples
 + Objective	Risk
 + Accurate financial reporting	Revenue recorded incorrectly
-+ Secure customer data	Unauthorized access
++ Secure customer data	Una access
 + Accurate payroll	Incorrect pay calculations
 + Regulatory compliance	Missing a required filing
 
@@ -142,7 +142,7 @@ Examples:
 
 + Missing data
 + Incorrect data
-+ Unauthorized changes
++ Una changes
 
 ### Risk Assessment
 
@@ -200,7 +200,7 @@ Risk ==> Control ==> Reduced Risk
 Example:
 
 #### Risk:
-Unauthorized vendor payment
+Una vendor payment
  
 #### Control:
 Manager approval required
@@ -232,7 +232,7 @@ Think of it this way:
 
 | Concept | Example |
 | --- | --- |
-| Risk | nauthorized payment |
+| Risk | Unauthorized payment |
 | Control | Approval requirement |
 | Control Activity | Manager reviews and signs approval |
 
