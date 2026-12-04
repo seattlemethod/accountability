@@ -18,7 +18,10 @@ Provenance is to information what a chain of custody is to physical evidence.
 
 Without provenance, you may have information. With provenance, you know whether that information deserves to be trusted.
 
-## Provenance in Everyday Business
+## Concepts
+Provenance | Source | Lineage | Derivation | Version | Traceability | Reproducibility 
+
+## The Big Idea
 
 Suppose a manager sees a reported revenue number of $10 million.
 
