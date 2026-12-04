@@ -14,7 +14,10 @@ The Economic Reality Model starts one level deeper and asks:
 
 Those questions exist whether the company uses SAP, Excel, QuickBooks, blockchain, RDF, or paper files.
 
-## The Core Business View
+## Concepts
+Resources | Events | Agents | Documentation | 
+
+## The Big Idea
 
 Think of every business as operating in a world made up of five things:
 
@@ -26,9 +29,9 @@ Think of every business as operating in a world made up of five things:
 
 These concepts appear directly in the model.
 
-### Economic Agents (Who?)
+### Agents (Who?)
 
-Agents are the parties participating in economic activities.
+Agents (a.k.a economic agents) are the parties participating in economic activities.
 
 Examples:
 
@@ -52,9 +55,9 @@ For example:
 
 All are economic agents.
 
-### Economic Resources (What?)
+### Resources (What?)
 
-Resources are things of value under someone's control.
+Resources (a.k.a. economic resources) are things of value under someone's control.
 
 Examples include:
 
@@ -80,9 +83,9 @@ Examples include:
 
 The model identifies resources as things that are scarce, valuable, or controlled by an economic agent.
 
-### Economic Events (What Happened?)
+### Events (What Happened?)
 
-An economic event is an occurrence that changes resources, rights, obligations, or claims.
+An event (a.k.a. economic event) is an occurrence that changes resources, rights, obligations, or claims.
 
 Examples:
 
@@ -130,6 +133,7 @@ Examples:
 + Lease agreement
 + Loan agreement
 + Employment agreement
++ Business contract
 
 The model models contracts as binding agreements among economic agents.
 
@@ -231,6 +235,9 @@ Evidence of cash movement.
 The cash movement is the event.
 
 The bank statement is evidence of the event.
+
+#### Documentation
+All these documents provide documentation for an event.
 
 ## Bank Accounts and Open Banking
 
