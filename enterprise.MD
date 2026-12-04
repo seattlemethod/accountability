@@ -166,7 +166,7 @@ Every node answers one of the following questions: (Question? Accountability Com
 + Where is it reported?	Reporting
 + Why should it be trusted?	Trust assessment
 
-A Business-Friendly Definition
+## Business-Friendly Definition
 
 An enterprise is a purpose-driven organization that creates value by coordinating people, processes, resources, and information under a system of governance. 
 Accountability is the mechanism that connects authority, responsibility, evidence, controls, assurance, and reporting so stakeholders can determine whether the enterprise is acting as intended and whether its claims can be trusted.
