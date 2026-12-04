@@ -12,7 +12,7 @@ Determination *leadsToConsequence* Consequence
 ## Governed Verbs (actions)
 The defined, auditable operations that are allowed to change the world.
 
-Record is Admissible | Claim is Provable | 
+Record is Admissible | Claim is Provable | Structure is Valid | Classification if Consistent
 
 ## The Big Idea
 
