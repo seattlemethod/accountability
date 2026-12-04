@@ -4,7 +4,10 @@ The essence of an audit trail is not merely a log of system activity. It is a ch
 who acted, and how the information progressed through reviews, approvals, verification, modification, publication, and other workflow events. 
 The model explicitly describes the audit trail as recording “changes, approvals, reviews, workflow transitions and action history” and as providing temporal accountability that complements provenance.
 
-In simple terms
+## Concepts
+Audit Trail | Provenance | Action 
+
+## In Simple Terms
 
 An audit trail answers questions such as:
 
