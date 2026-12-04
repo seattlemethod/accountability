@@ -9,7 +9,7 @@ Actor | Legitimacy | Authority | Governance | Accountability | Accounting | Repo
 Actor *hasResponsibility* Responsibility | Responsibility *hasExpectation* Expectation | Responsibility *hasOutcome* Outcome | Outcome *evidencedBy* Evidence | Evidence *assessedBy* Assessment | Assessment *producesDetermination* Determination |
 Determination *leadsToConsequence* Consequence 
 
-## Governed Verbs (actions)
+## Governed Changes (actions)
 The defined, auditable operations that are allowed to change the world.
 
 Trust enables Action | Legitimacy justifies Authority | Record is Admissible | Claim is Provable | Structure is Valid | Classification if Consistent
