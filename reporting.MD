@@ -7,7 +7,10 @@ Double entry bookkeeping provides the integrity mechanism. Accounting provides t
 > [!NOTE]
 > Financial Performance and Analysis (FP&A) information tends to be disconnected from financial reporting information.
 
-# Overview
+## Concepts
+Report Set | Report | Information Block | Disclosure | Fact | Reporting Style | Articulation | Intermediate Components | Dimension
+
+# The Big Idea
 Here is a nontechnical business-oriented summary of the logic expressed using machine interpretable technical formats such as XBRL and Turtle RDF ontology.
 
 > This logical model describes a business report as a structured system of facts, disclosures, dimensions, and validation rules that enables business information to be organized, explained, analyzed, and automatically checked for consistency and completeness.
@@ -15,12 +18,12 @@ Here is a nontechnical business-oriented summary of the logic expressed using ma
 > The logical model presents a business report as a structured collection of facts, organized into recognized reporting patterns, governed by rules, and capable of being validated automatically. Rather than viewing a report as a document, it views a report as a coherent information model that can be understood by both people and software.
 
 
-## Executive Summary of the Model
+## Overview
 The model describes a business report logically as a structured system of information that can be understood, validated, and reasoned about by both people and machines. A report is not viewed as a document of pages and paragraphs. Instead, it is viewed as a collection of facts organized into structures, disclosures, reporting patterns, dimensions, and rules.
 
 Its purpose is to provide a formal model of how business information is assembled, organized, communicated, checked, and interpreted.
 
-## 1. A Business Report Is Built Hierarchically
+## A Business Report Is Built Hierarchically
 
 The model defines a hierarchy:
 
@@ -36,7 +39,7 @@ In business terms:
 
 This means every report is ultimately composed of facts that have been organized into meaningful structures.
 
-## 2. Facts Are the Core Building Block
+## Facts Are the Core Building Block
 
 The model treats a fact as the fundamental unit of reporting. A fact is defined as:
 
@@ -53,7 +56,7 @@ Every fact must have:
 - exactly one fact value
 - at least three aspects that identify what the fact means
 
-## 3. Facts Have Values
+## Facts Have Values
 
 The model explicitly separates the fact itself from its value.
 
@@ -86,7 +89,7 @@ The model further distinguishes:
 
 This reflects the reality that reporting consists of both numbers and explanations.
 
-## 4. Facts Are Defined by Aspects
+## Facts Are Defined by Aspects
 
 One of the most important ideas in the model is the concept of an Aspect (a.k.a. Dimension, Axis).
 
@@ -112,7 +115,7 @@ Together these answer:
 
 Additional qualifiers that provide further capabilities to distinguish on fact from another fact can be added by a report model creator.
 
-## 5. The Model Distinguishes Stocks and Flows
+## The Model Distinguishes Stocks and Flows
 
 The reporting period aspect is further divided into:
 
@@ -138,7 +141,7 @@ Examples:
 
 This distinction is fundamental to accounting and financial reporting.
 
-## 6. Reports Follow Recognized Information Patterns
+## Reports Follow Recognized Information Patterns
 
 The model introduces the concept of an Information Model Definition that explains how information is organized within a structure.
 
@@ -182,7 +185,7 @@ Budget versus Actual
 
 Prior-period correction
 
-## 7. The Model Supports Dimensional Reporting
+## The Model Supports Dimensional Reporting
 
 The model recognizes that reports often need multiple perspectives on the same fact. As such, the model contains a flexible multidimensional model.
 
@@ -221,7 +224,7 @@ Therefore, things like Revenue can be analyzed by:
 
 simultaneously.
 
-## 8. Reports Have Structural Building Blocks
+## Reports Have Structural Building Blocks
 
 The model defines report elements used to construct reporting structures:
 
@@ -247,7 +250,7 @@ Networks are graph structures that connect report elements.
 The model sees reports as networks of related information rather than merely lists of facts. All information in a report is provided within some structure, meaning 
 that there is no information "free floating" in space. These structures of information are referred to as Information Blocks.  Information Blocks are used to create disclosures.
 
-## 9. The Model Models Disclosures Explicitly
+## The Model Models Disclosures Explicitly
 
 The model includes a disclosure framework:
 
@@ -262,7 +265,7 @@ This means:
 
 This captures not just reported information but how disclosures are expected to be prepared and presented.
 
-## 10. Business Reports Are Governed by Rules
+## Business Reports Are Governed by Rules
 
 A major portion of the model is devoted to rules (a.k.a. Conditions). Rules specify what is permitted, what is not permitted, assertions, restrictions, conatraints.
 
@@ -306,7 +309,7 @@ Translate one representation into another.
 
 Derive missing information from existing information. For example, it the line item "Noncurrent Assets" is not explicitly reported it specifies how to compute that line item.
 
-## 11. The Model Makes Strong Logical Separations
+## The Model Makes Strong Logical Separations
 
 The model includes formal disjointness axioms.
 
@@ -320,7 +323,7 @@ Examples:
 
 These logical boundaries prevent ambiguity and support automated reasoning.
 
-## The Most Important Idea
+## Essence
 
 This model embodies a very specific view of business reporting:
 
