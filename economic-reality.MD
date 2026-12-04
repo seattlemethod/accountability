@@ -15,7 +15,7 @@ The Economic Reality Model starts one level deeper and asks:
 Those questions exist whether the company uses SAP, Excel, QuickBooks, blockchain, RDF, or paper files.
 
 ## Concepts
-Resources | Events | Agents | Documentation | 
+Resources | Events | Agents | Documentation | Rights | Obligations | Claims
 
 ## The Big Idea
 
