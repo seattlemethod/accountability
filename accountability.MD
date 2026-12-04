@@ -5,7 +5,7 @@ Accountability creates the obligation to answer for performance; accountability 
 ## Concepts (nouns)
 Actor | Legitimacy | Authority | Governance | Accountability | Accounting | Reporting | Assurance | Claim | Fact | Structure | Evidence | Explanation | Quality | Trust | Responsibility
 
-## How Nouns Relate (verbs)
+## How Concepts Relate (verbs)
 Actor *hasResponsibility* Responsibility | Responsibility *hasExpectation* Expectation | Responsibility *hasOutcome* Outcome | Outcome *evidencedBy* Evidence | Evidence *assessedBy* Assessment | Assessment *producesDetermination* Determination |
 Determination *leadsToConsequence* Consequence 
 
