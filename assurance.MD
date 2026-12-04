@@ -33,12 +33,12 @@ The Assurance model describes assurance as a logical chain:
 
 ## Evidence is collected
 
-Contracts
-Approvals
-Reconciliations
-System logs
-Audit trails
-Confirmations
++ Contracts
++ Approvals
++ Reconciliations
++ System logs
++ Audit trails
++ Confirmations
 
 ## Findings are produced
 
@@ -93,7 +93,110 @@ Not all assurance provides the same level of confidence. The ontology and blog a
 
 An audit does not guarantee perfection. Rather, it provides reasonable assurance that information is free of material misstatement.
 
-## Why Evidence Matters
+## Evidence
+
+There are two types of evidence accumulated by testing: tests of controls; substantive tests.
+
+### Tests of Controls
+
+A test of controls evaluates whether a control is working as intended. The focus is not the account balance itself. 
+The focus is the process that is supposed to prevent or detect errors and whether that process can be relied upon.
+
+Example
+
+> Assertion: Payments are authorized before being made.
+
+> Control: Every payment over $10,000 requires manager approval.
+
+The auditor tests the control by examining a sample of payments and determining whether approvals actually occurred.
+
+Possible procedures include:
+
++ Inspection of approvals
++ Observation of employees performing the process
++ Inquiry of personnel
++ Reperformance of the control
++ Examination of system logs
+
+#### What the Auditor Concludes
+
+The auditor is trying to determine:
+
+> "Can I rely on this control?"
+
+If the control is effective, the auditor may reduce the amount of substantive testing required.
+
+### Substantive Tests
+A substantive test evaluates whether the reported information is materially correct.
+
+The focus is not the control. The focus is the assertion itself.
+
+Example
+
+> Assertion: Accounts receivable are $5,000,000.
+
+The auditor performs substantive procedures such as:
+
++ Confirming balances directly with customers
++ Examining invoices and supporting documents
++ Recalculating balances
++ Performing analytical procedures
++ Examining subsequent cash collections
+
+#### What the Auditor Concludes
+
+The auditor is trying to determine:
+
+"Is this reported amount materially correct?"
+
+### Two Different Paths to Assurance
+
+Consider inventory.
+
+#### Test of Controls
+
+The auditor asks:
+
++ Are inventory counts performed?
++ Are count sheets reviewed?
++ Are discrepancies investigated?
++ Are inventory movements properly authorized?
+
+This evaluates the inventory control system.
+
++ Control: All journal entries are approved.
++ Procedure: Inspect 25 journal entries.
++ Evidence: Approval records.
++ Finding: 24 approved, 1 exception.
++ Conclusion: Control generally operating effectively.
+
+#### Substantive Test
+
+The auditor asks:
+
++ Does the inventory actually exist?
++ Is it owned by the company?
++ Is it valued correctly?
++ Is the quantity correct?
+
+This evaluates the inventory assertion.
+
++ Assertion: Revenue = $100M.
++ Procedure: Confirm selected sales transactions.
++ Evidence: Customer confirmations.
++ Finding: Revenue supported.
++ Conclusion: No material misstatement identified.
+
+#### In Simple Terms
+
++ Tests of controls ask: "Can we trust the system?"
++ Substantive tests ask: "Can we trust the numbers?"
+
+Both ultimately lead to assurance, but they provide confidence from different directions. Controls provide confidence that the process is producing reliable information, 
+while substantive tests provide confidence that the reported assertions themselves are reliable. In a mature Accountability Framework, assurance is strongest when 
+both the controls and the underlying assertions are supported by evidence.
+
+### Why Evidence Matters
 
 The central idea is:
 
@@ -133,17 +236,11 @@ It combines:
 From the perspective of the broader Accountability Framework, assurance serves a critical role:
 
 + Assurance transforms accountability claims into trusted information.
-
 + Management makes assertions.
-
 + Operations generate evidence.
-
 + Assurance independently evaluates that evidence.
-
 + Stakeholders receive a conclusion or opinion they can rely upon.
-
 + Without assurance, organizations have claims.
-
 + With assurance, organizations have claims that have been independently evaluated and supported by evidence.
 
 ## A One-Sentence Definition
