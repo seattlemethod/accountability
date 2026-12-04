@@ -5,7 +5,7 @@ who acted, and how the information progressed through reviews, approvals, verifi
 The model explicitly describes the audit trail as recording “changes, approvals, reviews, workflow transitions and action history” and as providing temporal accountability that complements provenance.
 
 ## Concepts
-Audit Trail | Provenance | Action 
+Audit Trail | Provenance | Action | Create | Review | Modify | Publish
 
 ## In Simple Terms
 
