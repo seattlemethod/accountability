@@ -3,6 +3,11 @@
 An enterprise is an organized social and economic system that exists to achieve a purpose. It mobilizes people, processes, resources, authority, information, and technology to create value for stakeholders. 
 To accomplish its mission, the enterprise makes decisions, performs activities, manages risks, measures outcomes, reports results, and demonstrates accountability for its actions.
 
+## Concepts
+Purpose | Governance | Agents | Responsibilities | Resources | Obligations | Activities | Information | Decisions | Outcomes | Consequences | Accountability | Role | Employee | Management | Shareholder
+
+## The Big Idea
+
 The enterprise is not merely:
 
 + A legal entity
@@ -25,6 +30,7 @@ In practical terms, an enterprise consists of:
 + Information - What the enterprise knows.
 + Decisions - Choices made based on available information.
 + Outcomes - Results produced.
++ Consequences - Implecation of coutcomes.
 + Accountability - Demonstration that actions and outcomes align with authority, obligations, and expectations.
 
 ## The Enterprise as an Accountability System
