@@ -9,11 +9,14 @@ For a business professional, assurance is not really about audits, checklists, o
 
 > "Can I trust this information enough to make decisions with it?"
 
-# The Basic Assurance Chain
+## Concepts
+Assurance | Control | Risk | Evidence | Finding | Conclusion | Opinion | Review | Compilation | Inspection | Control Activity | Controls Test | Substantive Test | Management Assertion | Plan | 
+
+## The Basic Assurance Chain
 
 The Assurance model describes assurance as a logical chain:
 
-> Assertion → Evidence → Findings → Conclusion → Opinion
+> Assertion → Evidence → Finding → Conclusion → Opinion
 
 ## Someone makes an assertion
 
@@ -97,9 +100,9 @@ An audit does not guarantee perfection. Rather, it provides reasonable assurance
 
 There are two types of evidence accumulated by testing: tests of controls; substantive tests.
 
-### Tests of Controls
+### Controls Test
 
-A test of controls evaluates whether a control is working as intended. The focus is not the account balance itself. 
+A controls test evaluates whether a control is working as intended. The focus is not the account balance itself. 
 The focus is the process that is supposed to prevent or detect errors and whether that process can be relied upon.
 
 Example
