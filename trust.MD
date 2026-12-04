@@ -4,7 +4,10 @@ The Trust Model describes a simple but powerful business idea: trust should not 
 
 Rather than treating trust as a subjective feeling, the model defines trust as the result of good governance, accountability, transparency, controls, auditability, provenance, and independent assurance.
 
-## What Problem Is It Solving?
+## Concepts
+Trust | Transparency | Traceability | Explainability | Trackability
+
+## The Big Idea
 
 Organizations increasingly rely on complex systems, automated processes, AI models, and digital reporting. Stakeholders need confidence that information is accurate, decisions are responsible, and systems operate as intended.
 
@@ -190,7 +193,7 @@ to
 
 "Here is the evidence, governance, accountability structure, audit trail, and assurance that demonstrate why this should be trusted."
 
-## Conclusion
+## Essence
 
 The Trust Model defines trust as a measurable organizational capability rather than a subjective belief. 
 It proposes that trustworthy reports, systems, AI models, and business claims are the natural result of strong governance, accountability, 
