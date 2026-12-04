@@ -12,7 +12,7 @@ For a business professional, assurance is not really about audits, checklists, o
 ## Concepts
 Assurance | Control | Risk | Evidence | Finding | Conclusion | Opinion | Review | Compilation | Inspection | Control Activity | Controls Test | Substantive Test | Management Assertion | Plan | 
 
-## The Basic Assurance Chain
+## The Big Idea: The Basic Assurance Chain
 
 The Assurance model describes assurance as a logical chain:
 
