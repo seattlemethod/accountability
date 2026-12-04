@@ -15,7 +15,7 @@ Legitimacy is not merely another governance characteristic. Legitimacy is the so
 Legitimacy is the condition in which authority is accepted not because compliance is compelled, but because its exercise is understood, accountable, and judged to be appropriate.
 
 ## Concepts
-Legitimacy | Authority | Responsibility | Accountability | Role | Trust
+Legitimacy | Authority | Responsibility | Accountability | Role | Trust | Delegation | Obligation | Right | Policy | Stewardship
 
 ## The Big Idea
 
