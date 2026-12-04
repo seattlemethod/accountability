@@ -3,7 +3,7 @@
 The Accounting Model describes how real-world economic activity becomes financial reports. It provides a formal map showing how every reported number can be traced back to an actual business event.
 
 ## Concepts
-Economic Events | Transactions | Journal Entries | Ledger | Trial Balance | Account | Posting | Financial Line Item | Resource | Obligation | Subsidiary Ledger | 
+Economic Events | Transactions | Journal Entries | Ledger | Trial Balance | Account | Posting | Financial Line Item | Resource | Obligation | Subsidiary Ledger | Process
 
 ## The Big Idea
 
