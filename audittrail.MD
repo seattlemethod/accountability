@@ -35,6 +35,21 @@ Viewed alongside the broader idea of accountability, the model suggests that:
 + Audit Trail explains what happened to that information over time.
 + Together, they make information explainable, reviewable, and accountable.
 
+## Difference Between Audit Trail and Provenance
+
+The simplest way to distinguish them is:
+
++ Audit trail answers: "What happened to it?"
++ Provenance answers: "Where did this come from?"
+
+An audit trail enables the creation of a ***chain of actions and decisions***.
+
+> Create ==> Review ==> Modify ==> Approve ==> Publish
+
+Provenance enables the creation of a ***chain of origin and derivation***.
+
+> Invoice ==> Sales Transaction ==> General Ledger ==> Financial Statement
+
 ## One-sentence summary
 
 An audit trail is the chronological record of actions performed on information that provides temporal accountability by showing how information was reviewed, 
