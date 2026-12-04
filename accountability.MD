@@ -2,8 +2,17 @@
 
 Accountability creates the obligation to answer for performance; accountability enables the effectiveness of governance; accountability binds norms to actors; the obligation of agents (humans or machine) to structurally render an account to principles for stewardship and resource allocation; accountability influences behavior; accountability creates stewards; stewardship is the operational and ethical core of the loop
 
-## Concepts
-Legitimacy | Authority | Governance | Accountability | Accounting | Reporting | Assurance | Claim | Fact | Structure | Evidence | Explanation | Quality | Trust
+## Concepts (nouns)
+Actor | Legitimacy | Authority | Governance | Accountability | Accounting | Reporting | Assurance | Claim | Fact | Structure | Evidence | Explanation | Quality | Trust | Responsibility
+
+## How Nouns Relate (verbs)
+Actor *hasResponsibility* Responsibility | Responsibility *hasExpectation* Expectation | Responsibility *hasOutcome* Outcome | Outcome *evidencedBy* Evidence | Evidence *assessedBy* Assessment | Assessment *producesDetermination* Determination |
+Determination *leadsToConsequence* Consequence 
+
+## Governed Verbs (actions)
+The defined, auditable operations that are allowed to change the world.
+
+Record is Admissible | Claim is Provable | 
 
 ## The Big Idea
 
