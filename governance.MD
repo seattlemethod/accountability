@@ -14,22 +14,25 @@ Legitimacy is not merely another governance characteristic. Legitimacy is the so
 
 Legitimacy is the condition in which authority is accepted not because compliance is compelled, but because its exercise is understood, accountable, and judged to be appropriate.
 
-# Overview
+## Concepts
+Legitimacy | Authority | Responsibility | Accountability | Role | Trust
 
-The Governance Model is a structured model for describing how an organization establishes authority, assigns responsibilities, delegates work, and ensures accountability. Rather than focusing on technology, it can be viewed as a business framework that answers four fundamental questions:
+## The Big Idea
 
-+ Who has the authority to make decisions?
-+ Who is responsible for carrying out actions?
-+ Who is accountable for results?
-+ How is oversight maintained across the organization?
+The Governance Model is a structured model for describing how an enterprise establishes authority, assigns responsibilities, delegates work, and ensures accountability. Rather than focusing on technology, it can be viewed as a business framework that answers four fundamental questions:
+
++ Who has the authority to make decisions? (Authority)
++ Who is responsible for carrying out actions? (Responsibility)
++ Who is accountable for results? (Accountability)
++ How is oversight maintained across the organization? (Governance)
 
 Legitimacy → Authority → Responsibility → Accountability → Trust
 
-+ Legitimacy provides the justification.
-+ Authority provides decision rights.
-+ Responsibility assigns duties.
-+ Accountability creates answerability.
-+ Trust emerges when these relationships operate consistently and transparently.
++ ***Legitimacy*** provides the justification.
++ ***Authority*** provides decision rights.
++ ***Responsibility*** assigns duties.
++ ***Accountability*** creates answerability.
++ ***Trust*** emerges when these relationships operate consistently and transparently.
 
 ## Purpose
 
