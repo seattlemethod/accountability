@@ -5,6 +5,9 @@ In business terms, this Shapes module is best thought of as the quality-control 
 The other models define the business concepts such as actors, responsibilities, assertions, evidence, controls, risks, reports, audits, and trust. 
 The Shapes module defines the rules that determine whether those concepts have been populated correctly and completely.
 
+## Concepts
+Shape | Schema | Valid | Type | 
+
 ## A Business Analogy
 
 Consider a loan application, an expense report, or a financial statement.
@@ -278,7 +281,7 @@ Trust is earned because the assertion can answer:
 + What audit trail exists?
 + What assurance was performed?
 
-### Executive Summary
+### Essence
 
 For a business professional, the Shapes module is essentially a system of information quality requirements. It is a set of blueprints.
 
