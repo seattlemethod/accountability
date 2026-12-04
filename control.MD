@@ -3,6 +3,10 @@
 One reason control and risk models often confuse business professionals is that they are usually explained from the perspective 
 of auditors or compliance specialists rather than from the perspective of how work actually gets done within an enterprise.
 
+## Concepts
+Risk | Control | Control Activity | Monitor | Control Deficiency | Remediation | Process
+
+## In Simple Terms
 A business professional can think of the entire model as a simple cycle:
 
 + Things can go wrong (risks).
