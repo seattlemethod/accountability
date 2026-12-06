@@ -22,23 +22,31 @@ The following explains the different modules of the accountability model.  Each 
 ## Accountability Entry Point
 The accountability entry point pulls all the different modules together into one complete unit. Different entry points are expected to be created for different use cases.
 
-[Accountability Entry Point](https://github.com/seattlemethod/accountability/blob/main/accountability.MD)
-
 ## Foundation Module
 Provides the core abstractions of the accountability model and defines things that are shared by many of the other modules.
+
+[Foundation](https://github.com/seattlemethod/accountability/blob/main/foundation.MD)
 
 ## Economic Reality Module
 The economic reality module enable accountability to be grounded (a.k.a. pragmatic system) in the real world.  It provides the semantics of [Resources, Events, Agents](https://en.wikipedia.org/wiki/Resources,_events,_agents) (REA) adn
 ISO/IEC [Accounting and Economic Ontology](https://www.iso.org/standard/67199.html). It also provides artifacts from the real world such as documentation.
 
+[Economic Reality](https://github.com/seattlemethod/accountability/blob/main/economic-reality.MD)
+
 ## Control and Risk Module
 Control and risk module provides formal concepts for risk management, internal controls, control activities, monitoring, remediation, testing, and control effectiveness.
+
+[Control and Risk](https://github.com/seattlemethod/accountability/blob/main/control.MD)
 
 ## Accountability Module
 The accountability module provides the core artifacts and mechanisms related to accountability itself.
 
+[Accountability](https://github.com/seattlemethod/accountability/blob/main/accountability.MD)
+
 ## Governance Module
 The governance modeule defines what matters, creates objectives, obligations, permissions, rights, responsibilities, norms, establishes mandates, delegates authorities, sets standards, creates rules, provides oversight, establishes risk parameters.
+
+[Governance](https://github.com/seattlemethod/accountability/blob/main/governance.MD)
 
 ## Assurance Module
 The assurance module provides the core abstractions related to assurance, audit, reviews, compilations, audit testing, auditor judgement, audit evidence.
