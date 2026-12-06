@@ -22,6 +22,8 @@ The following explains the different modules of the accountability model.  Each 
 ## Accountability Entry Point
 The accountability entry point pulls all the different modules together into one complete unit. Different entry points are expected to be created for different use cases.
 
+[Accountability Entry Point](https://github.com/seattlemethod/accountability/accountability.MD)
+
 ## Foundation Module
 Provides the core abstractions of the accountability model and defines things that are shared by many of the other modules.
 
