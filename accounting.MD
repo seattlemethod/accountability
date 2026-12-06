@@ -5,6 +5,9 @@ The Accounting Model describes how real-world economic activity becomes financia
 >[!NOTE]
 > This should include the [ISO/IEC Accounting and Economic Ontology](https://www.iso.org/standard/67199.html) | [Also see](https://xbrlsite.azurewebsites.net/2026/prototypes/isoiec15955/isoiec15944_ModelStructure.html)
 
+>[!NOTE]
+> Should also use the ideas of Data Centric Accounting (DCA) from The Future of Accounting.
+
 ## Concepts
 Economic Events | Transactions | Journal Entries | Ledger | Trial Balance | Account | Posting | Financial Line Item | Resource | Obligation | Subsidiary Ledger | Process
 
