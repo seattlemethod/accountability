@@ -2,6 +2,9 @@
 
 The Accounting Model describes how real-world economic activity becomes financial reports. It provides a formal map showing how every reported number can be traced back to an actual business event.
 
+>[!NOTE]
+> This should include the [ISO/IEC Accounting and Economic Ontology](https://www.iso.org/standard/67199.html) | [Also see](https://xbrlsite.azurewebsites.net/2026/prototypes/isoiec15955/isoiec15944_ModelStructure.html)
+
 ## Concepts
 Economic Events | Transactions | Journal Entries | Ledger | Trial Balance | Account | Posting | Financial Line Item | Resource | Obligation | Subsidiary Ledger | Process
 
