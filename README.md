@@ -51,26 +51,43 @@ The governance modeule defines what matters, creates objectives, obligations, pe
 ## Assurance Module
 The assurance module provides the core abstractions related to assurance, audit, reviews, compilations, audit testing, auditor judgement, audit evidence.
 
+[Assurance](https://github.com/seattlemethod/accountability/blob/main/assurance.MD)
+
 ## Audit Trail Module
 The audit trail module provides the core abstractions related to records changes, approvals, reviews, workflow transitions and action history. (a.k.a. traceability and trackability)
+
+[Audit Trail](https://github.com/seattlemethod/accountability/blob/main/audittrail.MD)
 
 ## Provenance Module
 The provenance module provides mechanisms to discuss lineage, source, derivation, versioning, traceability, and reproducibility semantics. It is expected that this model will rely heavily on the W3C PROV-O ontology.
 >[!IMPORTANT]
 > The relationship between the provenance module and the audit trail module is still trying to be determined.
 
+[Provenance](https://github.com/seattlemethod/accountability/blob/main/provenance.MD)
+
 ## Accounting Module
 The accounting module provides the core abstractions and mechanisms related to double-entry bookkeeping and accounting such as journals, ledgers, trial balances, records, etc.
+
+[Accounting](https://github.com/seattlemethod/accountability/blob/main/accounting.MD)
 
 ## Reporting Module
 The reporting module provides the core abstractions and mechanisms related to expressing a report including a general business report and the financial statement which is a specialization of a general business report.
 
+[reporting](https://github.com/seattlemethod/accountability/blob/main/reporting.MD)
+
 ## Trust Module
 The trust module provides the core abstractions and mechanisms related to trust. Trust is modeled as an emergent property arising from governance, accountability, controls, provenance, auditability, and assurance.
+
+[Trust](https://github.com/seattlemethod/accountability/blob/main/trust.MD)
 
 ## Enterprise Module
 The enterprise module provides the core abstractions and mechanisms related to an enterprise and enables an enterprise to articulate its specific models, reports, and other artifacts and extend other modules as deemed appropriate.
 This is the "instance".
 
+[Enterprise](https://github.com/seattlemethod/accountability/blob/main/data.MD)
+
 ## Shapes and Schemas Module
 The shapes and schemas module provides definitions for the shapes or complex artifacts and schemas which explain and describe those complex artifacts.
+
+[Shapes](https://github.com/seattlemethod/accountability/blob/main/shapes.MD)
+
