@@ -84,8 +84,6 @@ The trust module provides the core abstractions and mechanisms related to trust.
 The enterprise module provides the core abstractions and mechanisms related to an enterprise and enables an enterprise to articulate its specific models, reports, and other artifacts and extend other modules as deemed appropriate.
 This is the "instance".
 
-[Enterprise](https://github.com/seattlemethod/accountability/blob/main/data.MD)
-
 ## Shapes and Schemas Module
 The shapes and schemas module provides definitions for the shapes or complex artifacts and schemas which explain and describe those complex artifacts.
 
