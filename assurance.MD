@@ -9,6 +9,9 @@ For a business professional, assurance is not really about audits, checklists, o
 
 > "Can I trust this information enough to make decisions with it?"
 
+>[!NOTE]
+> This should include the [Auditology](https://digitalfinancialreporting.blogspot.com/2026/09/auditology-science-of-audit-improvement.html)
+
 ## Concepts
 Assurance | Control | Risk | Evidence | Finding | Conclusion | Opinion | Review | Compilation | Inspection | Control Activity | Controls Test | Substantive Test | Management Assertion | Plan | 
 
