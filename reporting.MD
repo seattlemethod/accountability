@@ -7,6 +7,9 @@ Double entry bookkeeping provides the integrity mechanism. Accounting provides t
 > [!NOTE]
 > Financial Performance and Analysis (FP&A) information tends to be disconnected from financial reporting information. This should, perhaps, be a separate module based on [ACTUS](https://www.actusfrf.org/about)
 
+> [!NOTE]
+> Reporting should be based on OMG's Standard Business Report Model (SBRM) and XBRL International's Project Tavi
+
 ## Concepts
 Report Set | Report | Information Block | Disclosure | Fact | Reporting Style | Articulation | Intermediate Components | Dimension
 
