@@ -18,6 +18,9 @@ Provenance is to information what a chain of custody is to physical evidence.
 
 Without provenance, you may have information. With provenance, you know whether that information deserves to be trusted.
 
+>[!NOTE]
+> Should be based on [W3C PROV-O](https://www.w3.org/TR/prov-overview/)
+
 ## Concepts
 Provenance | Source | Lineage | Derivation | Version | Traceability | Reproducibility 
 
