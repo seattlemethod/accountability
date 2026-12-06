@@ -73,7 +73,7 @@ The accounting module provides the core abstractions and mechanisms related to d
 ## Reporting Module
 The reporting module provides the core abstractions and mechanisms related to expressing a report including a general business report and the financial statement which is a specialization of a general business report.
 
-[reporting](https://github.com/seattlemethod/accountability/blob/main/reporting.MD)
+[Reporting](https://github.com/seattlemethod/accountability/blob/main/reporting.MD)
 
 ## Trust Module
 The trust module provides the core abstractions and mechanisms related to trust. Trust is modeled as an emergent property arising from governance, accountability, controls, provenance, auditability, and assurance.
