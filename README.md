@@ -1,10 +1,10 @@
 # Accountability
 Accountability and trust by design framework
-+ ***Governance*** enables the possibility of accountability by defining what is expected.
-+ ***Accountability*** creates the obligation to answer for performance.
-+ ***Accounting*** creates an account of reality.
-+ ***Assurance*** is an independent account of an accounting.
-+ ***Reporting*** provides information about an accounting.
++ ***Governance*** enables the possibility of accountability by defining what is expected. Governance establishes goals, assigns responsibilities, and authorizes roles.
++ ***Accountability*** creates the obligation to answer for performance. Accountability evaluates whether responsibilities were fulfilled and goals achieved.
++ ***Accounting*** creates an account of reality. Accounting records evidence of what occurred following the governance which was prescribed.
++ ***Assurance*** is an independent account of an accounting. Assurance provides confidence that the resulting accountability claims can be trusted.
++ ***Reporting*** provides information about an accounting. Reporting summarizes the outcomes from actions taken based on decisions made and the consequences of those decisions.
 
 ![Accountability Framework](https://xbrlsite.azurewebsites.net/2026/library/accountability.jpg)
 
