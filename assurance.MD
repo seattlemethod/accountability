@@ -17,6 +17,22 @@ Assurance | Control | Risk | Evidence | Finding | Conclusion | Opinion | Review 
 
 ## The Big Idea: The Basic Assurance Chain
 
+At the heart of any organization is a work process, which is the way work is performed to achieve an objective. Because work processes are exposed to risks, organizations establish controls: policies, rules, requirements, and mechanisms that specify what should happen to reduce those risks and help ensure that objectives are achieved. A control is therefore a design or governance concept; it defines the expected behavior, not the actual execution.
+
+When a work process operates, the control is realized through one or more control activities. A control activity is the actual performance of the control in a specific situation. For example, a policy requiring manager approval for purchases over a certain amount is a control; the manager's approval of a particular purchase order is a control activity. As control activities occur, they generate evidence, such as workflow records, approvals, logs, reconciliations, or audit trail entries, that can demonstrate whether the control was performed.
+
+The role of assurance is to evaluate that evidence and determine whether confidence in the process, control, or outcome is justified. To do this, an auditor performs assurance procedures, such as inspection, observation, inquiry, confirmation, or reperformance. These procedures produce assurance findings, which are observations and assessments based on the evidence obtained. The auditor then synthesizes those findings into an assurance conclusion about whether the control is suitably designed, operating effectively, and can be relied upon for its intended purpose.
+
+Viewed as a complete chain, the flow is: risk leads to controls; controls are executed through control activities; control activities generate evidence; evidence is evaluated through assurance procedures; assurance procedures produce findings; findings support conclusions; and conclusions create justified assurance and trust.
+
++ Work process is how work is performed to obtain an operational objective.
++ Control is what should happen in a work process to mitigate risk
++ Control activity is actual performance of a control in terms of controlling risk
++ Evidence is what supports or demonstrates a control activity occurred or did not occur.
++ Assurance finding is the judgement reached as the result of an assurance procedure to reach an assurance conclusion; A finding is an observation, determination, exception, deficiency, or other assessment arising from the evidence obtained from an assurance procedure.
++ Assurance procedure is want an auditor does to obtain and evaluate evidence
++ Assurance is the justified confidence obtained from evaluating evidence regarding whether controls, processes, assertions, or subject matter can be relied upon for a stated purpose.
+
 The Assurance model describes assurance as a logical chain:
 
 > Assertion → Evidence → Finding → Conclusion → Opinion
