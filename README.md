@@ -16,6 +16,12 @@ Accountability and trust by design framework
 + [Trust by Design](https://digitalfinancialreporting.blogspot.com/2026/11/trust-by-design.html)
 </details>
 
+Governance establishes goals, assigns responsibilities, and authorizes roles. Agents acting in those roles become actors within particular situations. 
+Their intentions motivate decisions, which lead to actions organized into activities, steps, processes, and workflows. 
+These actions produce outcomes and ultimately consequences, creating new situations. Accounting records evidence of what occurred. 
+Accountability evaluates whether responsibilities were fulfilled and goals achieved. Assurance provides confidence that the resulting accountability claims can be trusted.
+This creates a complete semantic chain from purpose (goal) to effect (consequence).
+
 # Modularization
 The following explains the different modules of the accountability model.  Each of the modules works together. Modularization is conscious to maximize practicality, utility, and flexibility.
 
