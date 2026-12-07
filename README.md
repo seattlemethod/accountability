@@ -27,9 +27,9 @@ This creates a complete semantic chain from purpose (goal) to effect (consequenc
 Governance assigns Roles, Responsibilities, and establishes Goals
 
 Accounting records Actions, Decisions, Outcomes, Consequences
- 
+
 Accountability evaluates Responsibilities, Decisions, Actions, Consequences
- 
+
 Assurance validates Accountability Claims
 
 # Modularization
