@@ -6,6 +6,8 @@ Accountability and trust by design framework
 + ***Assurance*** is an independent account of an accounting. Assurance provides confidence that the resulting accountability claims can be trusted.
 + ***Reporting*** provides information about an accounting. Reporting summarizes the outcomes from actions taken based on decisions made and the consequences of those decisions.
 
+Governance creates expectations. Accounting creates evidence. Reporting creates transparency. Assurance creates confidence. Accountability creates answerability. Trust emerges when all of those work together.
+
 ![Accountability Framework](https://xbrlsite.azurewebsites.net/2026/library/accountability.jpg)
 
 
