@@ -22,6 +22,16 @@ These actions produce outcomes and ultimately consequences, creating new situati
 Accountability evaluates whether responsibilities were fulfilled and goals achieved. Assurance provides confidence that the resulting accountability claims can be trusted.
 This creates a complete semantic chain from purpose (goal) to effect (consequence).
 
+> Situation ==> Goal ==> Responsibility ==> Role ==> Agent ==> Intention ==> Decision ==> Action ==> Activity ==> Process ==> Workflow ==> Outcome ==> Consequence ==> New Situation
+
+Governance assigns Roles, Responsibilities, and establishes Goals
+
+Accounting records Actions, Decisions, Outcomes, Consequences
+ 
+Accountability evaluates Responsibilities, Decisions, Actions, Consequences
+ 
+Assurance validates Accountability Claims
+
 # Modularization
 The following explains the different modules of the accountability model.  Each of the modules works together. Modularization is conscious to maximize practicality, utility, and flexibility.
 
